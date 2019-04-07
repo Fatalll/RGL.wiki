@@ -54,7 +54,7 @@
 - выйти из игры
 
 ## Диаграмма прецедентов
-TODO
+![](https://raw.githubusercontent.com/Fatalll/RGL/doc/doc/use-case%202.png)
 
 # Архитектура системы
 
@@ -86,4 +86,4 @@ TODO
 # Взаимодействия и состояния
 
 ## Диаграмма последовательностей главного цикла
-![](https://raw.githubusercontent.com/Fatalll/RGL/doc/doc/use-case%202.png)
+TODO
