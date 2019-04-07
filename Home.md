@@ -81,7 +81,7 @@ TODO
     - `WorldMapLayout` - карта, содержащая в себе ландшафт и игровые объекты. 
 
 ## Диаграмма классов
-TODO
+![](https://raw.githubusercontent.com/Fatalll/RGL/doc/doc/class.png)
 
 # Взаимодействия и состояния
 
