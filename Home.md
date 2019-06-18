@@ -93,4 +93,4 @@
 ![](https://i.imgur.com/Cbk5fdk.png)
 
 ## Диаграмма конечных автоматов
-![](https://i.imgur.com/s8epX0L.png)
+![](https://github.com/Fatalll/RGL/blob/task-4/doc/fsm_game.png)
