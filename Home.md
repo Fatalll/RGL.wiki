@@ -89,8 +89,5 @@
 
 # Взаимодействия и состояния
 
-## Диаграмма последовательностей создания мира
-![](https://i.imgur.com/Cbk5fdk.png)
-
 ## Диаграмма конечных автоматов
 ![](https://github.com/Fatalll/RGL/blob/task-4/doc/fsm_game.png)
